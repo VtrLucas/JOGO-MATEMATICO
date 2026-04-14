@@ -4,18 +4,23 @@ y=random.randint(1,10)
 sinais=["+", "-", "*", "/"]
 sinal_operador = random.choice(sinais)
 resultado=x,sinal_operador,y
+print(x,sinal_operador,y)
 print(resultado)
 if (sinal_operador == "+") :
-  soma = x + y
-  print(soma)
+  resultado = x + y
+ # print(resultado)
 elif(sinal_operador == "-"):
-  subtracao = x - y
-  print(subtracao)
+  resultado = x - y
+ # print(resultado)
 elif(sinal_operador == "*"):
-  multiplicacao= x*y
-  print(multiplicacao)
+  resultado= x*y
+  #print(resultado)
 elif(sinal_operador == "/"):
-  divisao= x/y
-  print(divisao)
+  resultado= x/y
+ # print(resultado)
 else :
   print("não definido")
+resposta=float(input("digite o a resposta:"))
+verificador_resposta= resultado==resposta
+print(f"qual a resposta: {verificador_resposta}")
+print(f"a resposta e:{resultado}")
